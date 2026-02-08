@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ritsu - Premium noodles and momos. Experience authentic Asian flavors reimagined for the modern palate.">
+    <title>Ritsu | Premium Noodles & Momos</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">Ritsu</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#story" class="nav-link">Our Story</a></li>
+                <li><a href="#customize" class="nav-link">Customize</a></li>
+                <li><a href="#fresh" class="nav-link">Fresh</a></li>
+            </ul>
+            <a href="#menu" class="nav-cta">Order Now</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Scroll Animation -->
+    <section class="hero" id="hero">
+        <div class="hero-scroll-container">
+            <canvas id="heroCanvas"></canvas>
+            <div class="hero-overlay">
+                <p class="hero-tagline">Scroll to experience</p>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-spacer"></div>
+    </section>
+
+    <!-- Transition Section -->
+    <section class="transition-section">
+        <div class="container">
+            <h2 class="section-headline reveal-up">Where Tradition<br>Meets <span class="text-accent">Innovation</span></h2>
+            <p class="section-subtext reveal-up delay-1">Crafted with passion. Served with pride.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Our Menu</span>
+                <h2 class="section-title">Signature<br>Creations</h2>
+            </div>
+            
+            <div class="menu-tabs reveal-up delay-1">
+                <button class="menu-tab active" data-category="noodles">Signature Noodles</button>
+                <button class="menu-tab" data-category="momos">Momos</button>
+                <button class="menu-tab" data-category="healthy">Healthy Fusion</button>
+                <button class="menu-tab" data-category="specials">Chef's Specials</button>
+            </div>
+            
+            <div class="menu-content">
+                <!-- Noodles Category -->
+                <div class="menu-category active" id="noodles">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal-scale">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder noodles-1"></div>
+                                <span class="menu-badge">Bestseller</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Spicy Garlic Ramen</h3>
+                                <p>Rich broth, handmade noodles, soft-boiled egg, chashu pork</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹299</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-1">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder noodles-2"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Sesame Chili Noodles</h3>
+                                <p>Thin noodles, sesame sauce, chili oil, spring onions</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹249</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-2">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder noodles-3"></div>
+                                <span class="menu-badge new">New</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Truffle Mushroom Udon</h3>
+                                <p>Thick udon, shiitake, truffle butter, parmesan crisp</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹349</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-3">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder noodles-4"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Classic Hakka Noodles</h3>
+                                <p>Wok-tossed noodles, mixed vegetables, soy glaze</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹199</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Momos Category -->
+                <div class="menu-category" id="momos">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal-scale">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder momos-1"></div>
+                                <span class="menu-badge">Popular</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Steamed Chicken Momos</h3>
+                                <p>Juicy chicken filling, handcrafted dough, spicy red chutney</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹179</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-1">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder momos-2"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Crispy Fried Momos</h3>
+                                <p>Golden-fried, paneer filling, mayo-chili dip</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹199</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-2">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder momos-3"></div>
+                                <span class="menu-badge new">New</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Tandoori Momos</h3>
+                                <p>Chargrilled, smoky spices, mint yogurt</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹229</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-3">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder momos-4"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Jhol Momos</h3>
+                                <p>Swimming in tangy soup, herbs, sesame</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹209</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Healthy Fusion Category -->
+                <div class="menu-category" id="healthy">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal-scale">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder healthy-1"></div>
+                                <span class="menu-badge healthy">Healthy</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Millet Noodle Bowl</h3>
+                                <p>Organic millet noodles, steamed veggies, light tamari</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹279</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-1">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder healthy-2"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Whole Wheat Momos</h3>
+                                <p>Whole grain dough, veggie filling, no MSG</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹189</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-2">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder healthy-3"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Zucchini Noodle Stir-fry</h3>
+                                <p>Spiralized zucchini, tofu, ginger-garlic sauce</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹259</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-3">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder healthy-4"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Buddha Bowl</h3>
+                                <p>Brown rice, edamame, avocado, miso dressing</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹299</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chef's Specials Category -->
+                <div class="menu-category" id="specials">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal-scale">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder specials-1"></div>
+                                <span class="menu-badge chef">Chef's Pick</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Dragon Fire Ramen</h3>
+                                <p>Extremely spicy, dragon breath chili, fire-roasted pork</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹399</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-1">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder specials-2"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Black Sesame Noodles</h3>
+                                <p>Midnight-black sauce, silken noodles, gold leaf</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹449</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-2">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder specials-3"></div>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Lobster Momo Royale</h3>
+                                <p>Premium lobster filling, saffron cream, caviar</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹599</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal-scale delay-3">
+                            <div class="menu-card-image">
+                                <div class="menu-placeholder specials-4"></div>
+                                <span class="menu-badge new">Limited</span>
+                            </div>
+                            <div class="menu-card-content">
+                                <h3>Wagyu Beef Ramen</h3>
+                                <p>A5 wagyu slices, bone marrow broth, 62° egg</p>
+                                <div class="menu-card-footer">
+                                    <span class="price">₹799</span>
+                                    <button class="add-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story-section" id="story">
+        <div class="story-bg"></div>
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text reveal-left">
+                    <span class="section-tag">Our Story</span>
+                    <h2 class="section-title">Born from <span class="text-accent">Passion</span></h2>
+                    <p class="story-description">
+                        Ritsu began as a dream in Hyderabad's bustling streets — a vision to reimagine 
+                        Asian street food with premium ingredients and modern sensibilities. We source 
+                        locally, cook authentically, and serve passionately.
+                    </p>
+                    <p class="story-description">
+                        Every noodle is handmade. Every momo is crafted with care. Every bowl tells 
+                        our story of dedication to the perfect bite.
+                    </p>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Fresh Daily</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Zero</span>
+                            <span class="stat-label">Preservatives</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-visual reveal-right">
+                    <div class="story-image-container">
+                        <div class="story-image-placeholder"></div>
+                        <div class="floating-badge">
+                            <span>Est.</span>
+                            <span class="year">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customize Section -->
+    <section class="customize-section" id="customize">
+        <div class="container">
+            <div class="section-header center reveal-up">
+                <span class="section-tag">Build Your Bowl</span>
+                <h2 class="section-title">Your Bowl,<br>Your <span class="text-accent">Rules</span></h2>
+                <p class="section-subtext">Customize every element to match your taste and dietary needs</p>
+            </div>
+            
+            <div class="customize-grid">
+                <div class="customize-card reveal-up">
+                    <div class="customize-icon">🔥</div>
+                    <h3>Spice Level</h3>
+                    <p>From mild to volcanic — we cater to every heat tolerance</p>
+                    <div class="spice-levels">
+                        <span class="level active">Mild</span>
+                        <span class="level">Medium</span>
+                        <span class="level">Hot</span>
+                        <span class="level">🔥🔥🔥</span>
+                    </div>
+                </div>
+                <div class="customize-card reveal-up delay-1">
+                    <div class="customize-icon">🥬</div>
+                    <h3>Add-ons</h3>
+                    <p>Extra protein, vegetables, or toppings to make it yours</p>
+                    <div class="addon-tags">
+                        <span class="tag">+Egg</span>
+                        <span class="tag">+Tofu</span>
+                        <span class="tag">+Chicken</span>
+                        <span class="tag">+Prawns</span>
+                    </div>
+                </div>
+                <div class="customize-card reveal-up delay-2">
+                    <div class="customize-icon">🌿</div>
+                    <h3>Dietary Options</h3>
+                    <p>Vegan, gluten-free, keto-friendly — we've got you covered</p>
+                    <div class="diet-options">
+                        <span class="option">Vegan</span>
+                        <span class="option">GF</span>
+                        <span class="option">Keto</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fresh & Transparent Section -->
+    <section class="fresh-section" id="fresh">
+        <div class="container">
+            <div class="fresh-content">
+                <div class="fresh-visual reveal-left">
+                    <div class="fresh-image-grid">
+                        <div class="fresh-img fresh-img-1"></div>
+                        <div class="fresh-img fresh-img-2"></div>
+                        <div class="fresh-img fresh-img-3"></div>
+                    </div>
+                </div>
+                <div class="fresh-text reveal-right">
+                    <span class="section-tag">Transparency</span>
+                    <h2 class="section-title">Open Kitchen,<br>Open <span class="text-accent">Hearts</span></h2>
+                    <ul class="fresh-list">
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Watch your food being prepared in our open kitchen</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Locally sourced ingredients from verified farms</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>No artificial preservatives or MSG</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Daily preparation — nothing sits overnight</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn-secondary">See Our Kitchen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Section -->
+    <section class="social-section">
+        <div class="container">
+            <div class="section-header center reveal-up">
+                <span class="section-tag">@RitsuEats</span>
+                <h2 class="section-title">Join the<br><span class="text-accent">Community</span></h2>
+            </div>
+            
+            <div class="social-grid reveal-up delay-1">
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+                <div class="social-card">
+                    <div class="social-placeholder"></div>
+                </div>
+            </div>
+            
+            <div class="social-cta reveal-up delay-2">
+                <a href="#" class="btn-primary">Follow Us on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo">Ritsu</span>
+                    <p>Premium noodles and momos, crafted with passion in Hyderabad.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#customize">Customize</a></li>
+                        <li><a href="#fresh">Fresh Promise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <p>123 Banjara Hills<br>Hyderabad, 500034</p>
+                    <p>Open daily: 11am - 11pm</p>
+                    <a href="tel:+919876543210" class="phone">+91 98765 43210</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ritsu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/hero-animation.js"></script>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/animations.js"></script>
+</body>
+</html>
